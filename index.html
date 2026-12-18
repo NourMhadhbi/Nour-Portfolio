@@ -2162,8 +2162,74 @@
       </p>
 
       <div class="projects-scroll" id="projectsScroll">
+        <!-- PROJET 1 : PUBMED DATA WAREHOUSE -->
+        <div class="project-card reveal reveal-delay-1">
 
-        <!-- PROJET 01 : DOCUMIND -->
+          <a class="project-github" href="https://github.com/NourMhadhbi/pubmed-data-warehouse-analytics"
+            target="_blank" rel="noopener" aria-label="GitHub">
+            <!-- Icône GitHub : reprendre le SVG de tes autres cartes -->
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
+            </svg>
+          </a>
+
+          <div class="project-num">01</div>
+
+          <div class="project-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="8" ry="3" />
+              <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+              <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+              <path d="M4 18c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+            </svg>
+          </div>
+
+          <h3 data-i18n="proj10.title">
+            PubMed Data Warehouse
+          </h3>
+
+          <div class="project-desc" data-collapsed="true" data-i18n="proj10.desc">
+            <p>
+              Conception d'un <strong>Data Warehouse décisionnel</strong>
+              à partir de 4 036 fichiers XML PubMed.
+              Mise en place d'un pipeline ETL complet couvrant
+              l'extraction, le nettoyage, la transformation,
+              le chargement et la validation des données.
+              <br><br>
+              Modélisation dimensionnelle en schéma en étoile
+              avec tables de pont, chargement dans PostgreSQL,
+              création de vues SQL et analyses OLAP.
+              <br><br>
+              Déploiement d'un dashboard Grafana et
+              orchestration de l'architecture avec Docker Compose.
+            </p>
+          </div>
+
+          <button class="toggle-desc" data-open-modal="proj-10">
+            <span data-i18n="projects.details">Détails du projet</span>
+            <svg class="toggle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 3h6v6M10 14L21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            </svg>
+          </button>
+
+          <div class="project-stack">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>SQL</span>
+            <span>PostgreSQL</span>
+            <span>ETL</span>
+            <span>Data Warehouse</span>
+            <span>Star Schema</span>
+            <span>OLAP</span>
+            <span>Grafana</span>
+            <span>Docker</span>
+            <span>Jupyter</span>
+          </div>
+        </div>
+        <!-- PROJET 02 : DOCUMIND -->
         <div class="project-card reveal reveal-delay-2">
           <a class="project-github" href="https://github.com/NourMhadhbi/Documind.git" target="_blank" rel="noopener"
             aria-label="GitHub">
@@ -2172,7 +2238,7 @@
                 d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
             </svg>
           </a>
-          <div class="project-num">01</div>
+          <div class="project-num">02</div>
           <div class="project-logo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
               stroke-linejoin="round">
@@ -2224,7 +2290,7 @@
           </div>
         </div>
 
-        <!-- PROJET 02 : RETAIL INTELLIGENCE PLATFORM -->
+        <!-- PROJET 03 : RETAIL INTELLIGENCE PLATFORM -->
         <div class="project-card reveal reveal-delay-1">
           <a class="project-github" href="https://github.com/ZeinebGhrab/HM-Retail-Intelligence-platform.git"
             target="_blank" rel="noopener" aria-label="GitHub">
@@ -2233,7 +2299,7 @@
                 d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
             </svg>
           </a>
-          <div class="project-num">02</div>
+          <div class="project-num">03</div>
           <div class="project-logo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
               stroke-linejoin="round">
@@ -2291,7 +2357,7 @@
           </div>
         </div>
 
-        <!-- PROJET 03 : DÉTECTION AUTISME GNN -->
+        <!-- PROJET 04 : DÉTECTION AUTISME GNN -->
         <div class="project-card reveal reveal-delay-2">
           <a class="project-github" href="https://github.com/NourMhadhbi/Neuroscan-asd.git" target="_blank"
             rel="noopener" aria-label="GitHub">
@@ -2300,7 +2366,7 @@
                 d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
             </svg>
           </a>
-          <div class="project-num">03</div>
+          <div class="project-num">04</div>
           <div class="project-logo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
               stroke-linejoin="round">
@@ -2337,7 +2403,7 @@
               Networks</span><span>Scikit-learn</span><span>NumPy</span></div>
         </div>
 
-        <!-- PROJET 04 : SHOP LIFTING -->
+        <!-- PROJET 05 : SHOP LIFTING -->
         <div class="project-card reveal reveal-delay-3">
           <a class="project-github" href="https://github.com/nour-mhadhbi/anavid-shop-lifting" target="_blank"
             rel="noopener" aria-label="GitHub">
@@ -2346,7 +2412,7 @@
                 d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
             </svg>
           </a>
-          <div class="project-num">04</div>
+          <div class="project-num">05</div>
           <div class="project-logo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
               stroke-linejoin="round">
@@ -2382,7 +2448,7 @@
               React</span><span>MySQL</span><span>Docker Compose</span></div>
         </div>
 
-        <!-- PROJET 05 : GESTIONNAIRE DE TÂCHES -->
+        <!-- PROJET 06 : GESTIONNAIRE DE TÂCHES -->
         <div class="project-card reveal reveal-delay-4">
           <a class="project-github" href="https://github.com/nour-mhadhbi/smart-task-manager" target="_blank"
             rel="noopener" aria-label="GitHub">
@@ -2391,7 +2457,7 @@
                 d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
             </svg>
           </a>
-          <div class="project-num">05</div>
+          <div class="project-num">06</div>
           <div class="project-logo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
               stroke-linejoin="round">
@@ -2430,7 +2496,7 @@
               JPA</span><span>MySQL</span><span>Thymeleaf</span><span>Bootstrap</span></div>
         </div>
 
-        <!-- PROJET 06 : EDUADMIN -->
+        <!-- PROJET 07 : EDUADMIN -->
         <div class="project-card reveal reveal-delay-1">
           <a class="project-github" href="https://github.com/NourMhadhbi/EduAdmin.git" target="_blank" rel="noopener"
             aria-label="GitHub">
@@ -2439,7 +2505,7 @@
                 d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
             </svg>
           </a>
-          <div class="project-num">06</div>
+          <div class="project-num">07</div>
           <div class="project-logo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
               stroke-linejoin="round">
@@ -2478,7 +2544,7 @@
               DeepFace</span><span>PHPMailer</span><span>Dompdf</span></div>
         </div>
 
-        <!-- PROJET 07 : GESTION FACTURES -->
+        <!-- PROJET 08 : GESTION FACTURES -->
         <div class="project-card reveal reveal-delay-2">
           <a class="project-github" href="https://github.com/nour-mhadhbi/invoice-manager-flask" target="_blank"
             rel="noopener" aria-label="GitHub">
@@ -2487,7 +2553,7 @@
                 d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
             </svg>
           </a>
-          <div class="project-num">07</div>
+          <div class="project-num">08</div>
           <div class="project-logo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
               stroke-linejoin="round">
@@ -2523,7 +2589,7 @@
           </div>
         </div>
 
-        <!-- PROJET 08 : RÉSERVATION MUNICIPALE -->
+        <!-- PROJET 09 : RÉSERVATION MUNICIPALE -->
         <div class="project-card reveal reveal-delay-3">
           <a class="project-github" href="https://github.com/nour-mhadhbi/municipal-reservation" target="_blank"
             rel="noopener" aria-label="GitHub">
@@ -2532,7 +2598,7 @@
                 d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
             </svg>
           </a>
-          <div class="project-num">08</div>
+          <div class="project-num">09</div>
           <div class="project-logo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
               stroke-linejoin="round">
@@ -2564,7 +2630,7 @@
           <div class="project-stack"><span>Spring Boot</span><span>Bootstrap</span><span>HTML</span></div>
         </div>
 
-        <!-- PROJET 09 : APPLICATION MOBILE COSMÉTIQUE -->
+        <!-- PROJET 10 : APPLICATION MOBILE COSMÉTIQUE -->
         <div class="project-card reveal reveal-delay-1">
           <a class="project-github" href="https://github.com/nour-mhadhbi/cosmetics-mobile-app" target="_blank"
             rel="noopener" aria-label="GitHub">
@@ -2573,7 +2639,7 @@
                 d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.8 5.65-5.47 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z" />
             </svg>
           </a>
-          <div class="project-num">09</div>
+          <div class="project-num">10</div>
           <div class="project-logo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
               stroke-linejoin="round">
@@ -2605,6 +2671,8 @@
           </button>
           <div class="project-stack"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
         </div>
+
+
 
       </div>
     </div>
@@ -2804,9 +2872,9 @@
         "experience.label": "Expérience",
         "experience.title": "Là où j'ai livré, en équipe et en autonomie",
         "projects.label": "Réalisations",
-        "projects.title": "Neuf projets, du modèle à l'interface",
+        "projects.title": "Dix projets, du modèle à l'interface",
         "projects.subtitle": "Une sélection de projets académiques et personnels qui couvrent l'IA, l'ingénierie de données et le développement d'applications complètes.",
-        "projects.hint": "Faites glisser pour voir les 9 projets",
+        "projects.hint": "Faites glisser pour voir les 10 projets",
         "projects.details": "Détails du projet",
         "skills.label": "Compétences techniques",
         "skills.title": "Ce avec quoi je travaille",
@@ -2884,6 +2952,12 @@
         "proj9.modal.num": "PROJET 09",
         "proj9.modal.title": "Application mobile cosmétique",
         "proj9.modal.body": "<p>Projet de développement d'une application mobile dédiée au domaine de la cosmétique, conçue pour proposer une expérience utilisateur simple et adaptée aux besoins d'un cas d'usage cosmétique.</p><p>L'application a été développée avec Flutter, permettant de concevoir une interface mobile multiplateforme et interactive. Elle intègre un système d'authentification des utilisateurs ainsi que le stockage et la gestion des données avec Firebase, assurant la communication entre l'application et les services backend.</p><p>Ce projet m'a permis de renforcer mes compétences en développement mobile multiplateforme, conception d'interfaces utilisateurs et intégration de services cloud, notamment pour la gestion de l'authentification et des données.</p>",
+        "proj10.title": "PubMed Data Warehouse",
+        "proj10.desc": "<p>Conception d'un <strong>Data Warehouse décisionnel</strong> à partir de 4 036 fichiers XML PubMed. Mise en place d'un pipeline ETL complet couvrant l'extraction, le nettoyage, la transformation, le chargement et la validation des données.<br><br>Modélisation dimensionnelle en schéma en étoile avec tables de pont, chargement dans PostgreSQL, création de vues SQL et analyses OLAP.<br><br>Déploiement d'un dashboard Grafana et orchestration de l'architecture avec Docker Compose.</p>",
+
+        "proj10.modal.num": "PROJET 10",
+        "proj10.modal.title": "PubMed Data Warehouse",
+        "proj10.modal.body": "<p>Conception et réalisation d'un Data Warehouse à partir de 4 036 fichiers XML issus de PubMed.</p><p>Développement d'un pipeline ETL avec Python et Pandas : extraction, nettoyage, déduplication, standardisation et transformation des données.</p><p>Conception d'un modèle dimensionnel en schéma en étoile avec une table de faits, des dimensions et des tables de pont pondérées.</p><p>Chargement dans PostgreSQL, création de vues SQL et contrôles automatiques de qualité et d'intégrité des données.</p><p>Développement d'un dashboard Grafana pour les analyses OLAP et orchestration des services avec Docker Compose.</p>",
         "skills.cat.bigdata": "Big Data & Streaming",
         "skills.cat.mlops": "MLOps & Monitoring",
         "skills.cat.languages": "Langages de programmation",
@@ -2935,9 +3009,9 @@
         "experience.label": "Experience",
         "experience.title": "Where I delivered, in teams and autonomously",
         "projects.label": "Work",
-        "projects.title": "Nine projects, from model to interface",
+        "projects.title": "Ten projects, from model to interface",
         "projects.subtitle": "A selection of academic and personal projects covering AI, data engineering, and full application development.",
-        "projects.hint": "Swipe to see the 9 projects",
+        "projects.hint": "Swipe to explore all 10 projects",
         "projects.details": "Project details",
         "skills.label": "Technical skills",
         "skills.title": "What I work with",
@@ -3015,6 +3089,12 @@
         "proj9.modal.num": "PROJECT 09",
         "proj9.modal.title": "Cosmetics Mobile Application",
         "proj9.modal.body": "<p>Project developing a mobile application dedicated to the cosmetics field, designed to offer a simple user experience suited to a cosmetics use case.</p><p>The application was built with Flutter, enabling a cross-platform, interactive mobile interface. It includes a user authentication system as well as data storage and management with Firebase, handling communication between the application and backend services.</p><p>This project let me strengthen my skills in cross-platform mobile development, user interface design, and cloud service integration, particularly for authentication and data management.</p>",
+        "proj10.title": "PubMed Data Warehouse",
+        "proj10.desc": "<p>Design of a <strong>Business Intelligence Data Warehouse</strong> based on 4,036 PubMed XML files. Implementation of a complete ETL pipeline covering data extraction, cleaning, transformation, loading, and validation.<br><br>Dimensional modeling using a star schema with bridge tables, data loading into PostgreSQL, SQL view creation, and OLAP analysis.<br><br>Deployment of a Grafana dashboard and orchestration of the architecture using Docker Compose.</p>",
+
+        "proj10.modal.num": "PROJECT 10",
+        "proj10.modal.title": "PubMed Data Warehouse",
+        "proj10.modal.body": "<p>Design and implementation of a Data Warehouse based on 4,036 XML files from PubMed.</p><p>Development of an ETL pipeline using Python and Pandas, including data extraction, cleaning, deduplication, standardization, and transformation.</p><p>Design of a dimensional model using a star schema with a fact table, dimension tables, and weighted bridge tables.</p><p>Data loading into PostgreSQL, SQL view creation, and automated data quality and integrity checks.</p><p>Development of a Grafana dashboard for OLAP analysis and orchestration of services using Docker Compose.</p>",
         "skills.cat.bigdata": "Big Data & Streaming",
         "skills.cat.mlops": "MLOps & Monitoring",
         "skills.cat.languages": "Programming Languages",
@@ -3219,6 +3299,97 @@
   </script>
 
   <!-- ==================== MODALS PROJETS ==================== -->
+
+  <!-- MODAL PROJET 10 : PUBMED DATA WAREHOUSE -->
+  <div class="project-modal" id="proj-10" role="dialog" aria-modal="true">
+
+    <div class="modal-panel">
+
+      <button class="modal-close" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <div class="modal-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <ellipse cx="12" cy="5" rx="8" ry="3" />
+            <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+            <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+          </svg>
+        </div>
+
+        <div class="modal-title-wrap">
+          <span class="modal-num" data-i18n="proj10.modal.num">
+            PROJET 10
+          </span>
+          <h3 class="modal-title" data-i18n="proj10.modal.title">
+            PubMed Data Warehouse
+          </h3>
+        </div>
+      </div>
+
+      <div class="modal-body" data-i18n="proj10.modal.body">
+        <p>
+          Conception et réalisation d'un Data Warehouse
+          à partir de 4 036 fichiers XML issus de PubMed,
+          afin de transformer les publications scientifiques
+          en données structurées et exploitables.
+        </p>
+
+        <p>
+          Développement d'un pipeline ETL avec Python et Pandas :
+          extraction des données XML, nettoyage, déduplication,
+          standardisation et transformation.
+        </p>
+
+        <p>
+          Conception d'un modèle dimensionnel en schéma en étoile,
+          composé d'une table de faits, de dimensions et de tables
+          de pont pondérées pour gérer les relations plusieurs-à-plusieurs.
+        </p>
+
+        <p>
+          Chargement des données dans PostgreSQL, création de vues
+          SQL et mise en place de contrôles automatiques pour vérifier
+          la qualité, la cohérence et l'intégrité des données.
+        </p>
+
+        <p>
+          Développement d'un dashboard Grafana pour les analyses OLAP :
+          évolution des publications, revues, pays, auteurs et mots-clés.
+        </p>
+
+        <p>
+          Conteneurisation et orchestration des services ETL,
+          PostgreSQL et Grafana avec Docker Compose.
+        </p>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-stack">
+          <span>Python</span>
+          <span>Pandas</span>
+          <span>PostgreSQL</span>
+          <span>SQL</span>
+          <span>ETL</span>
+          <span>Data Warehouse</span>
+          <span>Grafana</span>
+          <span>Docker</span>
+          <span>OLAP</span>
+        </div>
+
+        <div class="modal-links">
+          <a class="modal-github" href="https://github.com/NourMhadhbi/pubmed-data-warehouse-analytics" target="_blank"
+            rel="noopener">
+            Voir sur GitHub
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
 
   <!-- MODAL PROJET 01 : DOCUMIND -->
   <div class="project-modal" id="proj-1" role="dialog" aria-modal="true">
